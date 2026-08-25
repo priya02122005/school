@@ -1,4 +1,4 @@
-import java util.Scanner;
+// Student Marks Management Programimport java util.Scanner;
 public class StudentMarks
 {
   public static void main(String args[])
